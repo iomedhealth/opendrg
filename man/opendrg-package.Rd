@@ -9,11 +9,13 @@
 Re-implements hospital casemix grouping logic in R so that it can be run anywhere, without vendor binaries. Groupers are expressed as published logic tables plus a small evaluation engine, starting with the CMS Medicare Severity Diagnosis Related Groups (MS-DRG) grouper and, later, the NHS England HRG4+ groupers. Inputs and outputs are plain data frames so the package composes with the tidyverse and, eventually, with database backends through 'dbplyr'.
 }
 \author{
-\strong{Maintainer}: Gabriel Maeztu \email{gabriel.maeztu@gmail.com}
+\strong{Maintainer}: Gabriel Maeztu \email{gabriel.maeztu@iomed.health}
 
 Authors:
 \itemize{
-  \item Gabriel Maeztu \email{gabriel.maeztu@gmail.com}
+  \item Gabriel Maeztu \email{gabriel.maeztu@iomed.health}
+  \item Gianluca Fabiano \email{gianluca.fabiano@ndorms.ox.ac.uk}
+  \item Rafael Pinedo-Villanueva \email{rafael.pinedo@ndorms.ox.ac.uk}
 }
 
 }

@@ -1,8 +1,20 @@
 Package: opendrg
 Title: Open, Portable Implementations of Hospital Casemix Groupers
 Version: 0.0.0.9000
-Authors@R: 
-    person("Gabriel", "Maeztu", , "gabriel.maeztu@gmail.com", role = c("aut", "cre"))
+Authors@R: c(
+    person(given = "Gabriel",
+           family = "Maeztu",
+           role = c("aut", "cre"),
+           email = "gabriel.maeztu@iomed.health"),
+    person(given = "Gianluca",
+           family = "Fabiano",
+           role = "aut",
+           email = "gianluca.fabiano@ndorms.ox.ac.uk"),
+    person(given = "Rafael",
+           family = "Pinedo-Villanueva",
+           role = "aut",
+           email = "rafael.pinedo@ndorms.ox.ac.uk")
+  )
 Description: Re-implements hospital casemix grouping logic in R so that it can be
     run anywhere, without vendor binaries. Groupers are expressed as published
     logic tables plus a small evaluation engine, starting with the CMS Medicare
