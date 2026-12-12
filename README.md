@@ -696,6 +696,9 @@ Actions.
   Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal
   Sciences (NDORMS), University of Oxford, Oxford, UK
   (`rafael.pinedo@ndorms.ox.ac.uk`)
+* **Oxford HEOR Team** — [Health Economics and Outcomes Research (HEOR-NDORMS)](https://github.com/HEOR-NDORMS),
+  Nuffield Department of Orthopaedics, Rheumatology and Musculoskeletal
+  Sciences (NDORMS), University of Oxford, Oxford, UK
 
 ## Licensing
 
@@ -714,4 +717,4 @@ government data:
 * `article/wp_opendrg.pdf` — technical whitepaper describing the design and
   the verification in detail.
 * [CMS MS-DRG classifications and software](https://www.cms.gov/medicare/payment/prospective-payment-systems/acute-inpatient-pps/ms-drg-classifications-and-software)
-* [NHS England National Casemix Office: groupers and tools](https://digital.nhs.uk/services/national-casemix-office/downloads-groupers-and-tools)
+* NHS England National Casemix Office groupers and tools (`https://digital.nhs.uk/services/national-casemix-office/downloads-groupers-and-tools`)

@@ -1,6 +1,6 @@
 Package: opendrg
 Title: Open, Portable Implementations of Hospital Casemix Groupers
-Version: 0.0.0.9000
+Version: 0.1.0
 Authors@R: c(
     person(given = "Gabriel",
            family = "Maeztu",
@@ -13,16 +13,23 @@ Authors@R: c(
     person(given = "Rafael",
            family = "Pinedo-Villanueva",
            role = "aut",
-           email = "rafael.pinedo@ndorms.ox.ac.uk")
+           email = "rafael.pinedo@ndorms.ox.ac.uk"),
+    person(given = "IOMED Medical Solutions S.L.",
+           role = "cph")
   )
-Description: Re-implements hospital casemix grouping logic in R so that it can be
-    run anywhere, without vendor binaries. Groupers are expressed as published
-    logic tables plus a small evaluation engine, starting with the CMS Medicare
-    Severity Diagnosis Related Groups (MS-DRG) grouper and, later, the NHS
-    England HRG4+ groupers. Inputs and outputs are plain data frames so the
-    package composes with the tidyverse and, eventually, with database backends
-    through 'dbplyr'.
+Description: Re-implements hospital casemix grouping logic in R from official
+    published rule tables without vendor or platform-bound binaries. Supports
+    Centers for Medicare and Medicaid Services (CMS) Medicare Severity
+    Diagnosis Related Groups (MS-DRG), National Health Service (NHS) England
+    Healthcare Resource Groups (HRG4+) across inpatient, outpatient, emergency,
+    critical-care, and renal settings, and NHS England Prescribed Specialised
+    Services (PSS) identification rules. Includes read-only 'dbplyr' adapters
+    for Observational Medical Outcomes Partnership (OMOP) Common Data Model
+    (CDM) databases via 'CDMConnector' and Spanish discharge register
+    (RAE-CMBD) extracts.
 License: MIT + file LICENSE
+URL: https://www.iomed.health/, https://github.com/iomedhealth/opendrg
+BugReports: https://github.com/iomedhealth/opendrg/issues
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 Depends: 
@@ -49,5 +56,4 @@ Suggests:
     rmarkdown,
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
-LazyData: false
 Config/roxygen2/version: 8.1.0

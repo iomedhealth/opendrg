@@ -6,7 +6,16 @@
 \alias{opendrg-package}
 \title{opendrg: Open, Portable Implementations of Hospital Casemix Groupers}
 \description{
-Re-implements hospital casemix grouping logic in R so that it can be run anywhere, without vendor binaries. Groupers are expressed as published logic tables plus a small evaluation engine, starting with the CMS Medicare Severity Diagnosis Related Groups (MS-DRG) grouper and, later, the NHS England HRG4+ groupers. Inputs and outputs are plain data frames so the package composes with the tidyverse and, eventually, with database backends through 'dbplyr'.
+Re-implements hospital casemix grouping logic in R from official published rule tables without vendor or platform-bound binaries. Supports Centers for Medicare and Medicaid Services (CMS) Medicare Severity Diagnosis Related Groups (MS-DRG), National Health Service (NHS) England Healthcare Resource Groups (HRG4+) across inpatient, outpatient, emergency, critical-care, and renal settings, and NHS England Prescribed Specialised Services (PSS) identification rules. Includes read-only 'dbplyr' adapters for Observational Medical Outcomes Partnership (OMOP) Common Data Model (CDM) databases via 'CDMConnector' and Spanish discharge register (RAE-CMBD) extracts.
+}
+\seealso{
+Useful links:
+\itemize{
+  \item \url{https://www.iomed.health/}
+  \item \url{https://github.com/iomedhealth/opendrg}
+  \item Report bugs at \url{https://github.com/iomedhealth/opendrg/issues}
+}
+
 }
 \author{
 \strong{Maintainer}: Gabriel Maeztu \email{gabriel.maeztu@iomed.health}
@@ -16,6 +25,11 @@ Authors:
   \item Gabriel Maeztu \email{gabriel.maeztu@iomed.health}
   \item Gianluca Fabiano \email{gianluca.fabiano@ndorms.ox.ac.uk}
   \item Rafael Pinedo-Villanueva \email{rafael.pinedo@ndorms.ox.ac.uk}
+}
+
+Other contributors:
+\itemize{
+  \item IOMED Medical Solutions S.L. [copyright holder]
 }
 
 }
